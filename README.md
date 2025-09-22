@@ -22,5 +22,7 @@ It showcases architectural visualization projects and includes custom email inte
 - Google Cloud Platform
 - WP Mail SMTP Plugin
 
+![Homepage Screenshot](Screenshot%202023-09-22-220011.png)
+
 
 
