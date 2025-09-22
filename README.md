@@ -22,7 +22,8 @@ It showcases architectural visualization projects and includes custom email inte
 - Google Cloud Platform
 - WP Mail SMTP Plugin
 
-![Homepage Screenshot](Screenshot%202023-09-22-220011.png)
+This site was created as part of my portfolio to showcase my ability to build functional, responsive, and optimized websites using free tools.  
+The Gmail API integration ensures reliable email delivery, and the Astra + Elementor combo allowed for fast and flexible design.
 
 
 
